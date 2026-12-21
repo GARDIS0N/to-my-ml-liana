@@ -1,0 +1,22 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vercel/
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Private chat exports & archives
+*WhatsApp*
+*.zip
+*.txt
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
