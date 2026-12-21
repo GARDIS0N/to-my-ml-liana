@@ -1,28 +1,25 @@
-# Our Story ❤️ — To My ML, Liana
+# To My ML, Liana ❤️ — Interactive Surprise Journey
 
-A personalized romantic interactive website built for Elizabeth (Liana) from Gardison, powered by **React, TypeScript, Tailwind CSS, Framer Motion, and Lucide Icons**.
+A full-screen, step-by-step interactive romantic surprise experience built for Elizabeth (Liana) from Gardison using **React, TypeScript, Tailwind CSS, Framer Motion, and Lucide Icons**.
 
-## What’s Inside
+## The 6 Full-Screen Surprises
 
-1. **Opening: To My ML ❤️** — Velvet burgundy & rose-gold welcome featuring our real couple portrait and soft copyright-free Web Audio piano music.
-2. **Live Counter** — Ticking live from November 1, 2026 (`src/config/loveConfig.ts`).
-3. **How Our Story Began** — Freshers' Night, October 17, and November 1 (`tuko field jamo!`).
-4. **Our Journey** — Verified chronological timeline from October 17 through December 2026.
-5. **Our Beautiful Memories** — All three original December 5, 2026 photographs (`/public/photos/photo-1.jpg`, `photo-2.jpg`, `photo-3.jpg`) with interactive zoom lightbox.
-6. **Little Things That Make Us Special** — 8 interactive cards celebrating our real nicknames, inside jokes, and shared moments.
-7. **A Personal Love Letter to Liana** — Written in Gardison's natural voice with Kiswahili & Kalenjin expressions.
-8. **Our Dreams & Future** + **When You Miss Me** — Our shared hopes, promises, and comfort messages.
-9. **A Surprise Final Message** — Animated wax-sealed `"ML"` envelope + glowing beating heart finale.
+1. **Welcome** — A mysterious invitation asking ML if she is ready for something special.
+2. **The Letter** — An animated wax-sealed `"ML"` envelope that opens to reveal Gardison's personal letter.
+3. **Our Memories** — Individual reveal of our three original December 5, 2026 photographs with verified captions and tap-to-zoom lightbox.
+4. **Reasons I Adore You** — Interactive numbered heart cards revealing 8 genuine moments and inside jokes.
+5. **Our Dreams** — Interactive showcase of the moments and future we look forward to sharing.
+6. **The Grand Finale** — A celebratory rose-gold confetti finale with our portrait, glowing heart, and final message.
 
-## Local Development
+## Soundtrack
+
+Powered by Rotimi's official **"Love Somebody"** via YouTube's authorized IFrame Player (`U7Vl8ycfaYo`), paused by default until ML taps **Our Song**, with official YouTube & Apple Music links.
+
+## Local Development & Updating
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Production Build
-
-```bash
-npm run build
-```
+Push any changes to `main` and GitHub Actions (`.github/workflows/deploy.yml`) will automatically rebuild and redeploy to GitHub Pages.

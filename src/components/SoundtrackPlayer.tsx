@@ -202,7 +202,7 @@ export const SoundtrackPlayer: React.FC<SoundtrackPlayerProps> = ({
             exit={{ opacity: 0, y: 12, scale: 0.96 }}
             transition={{ duration: 0.25 }}
             aria-label="Our Song Soundtrack Player"
-            className="rose-gold-border fixed right-3.5 bottom-16 z-40 w-[calc(100vw-1.75rem)] max-w-xs overflow-hidden rounded-3xl bg-[#fffaf7]/98 p-4 shadow-[0_18px_50px_rgba(58,16,32,0.28)] backdrop-blur-md sm:right-6 sm:bottom-20"
+            className="rose-gold-border fixed top-16 right-3.5 z-40 w-[calc(100vw-1.75rem)] max-w-xs overflow-hidden rounded-3xl bg-[#fffaf7]/98 p-4 shadow-[0_18px_50px_rgba(58,16,32,0.28)] backdrop-blur-md sm:top-18 sm:right-6"
           >
             <div className="flex items-start justify-between gap-2">
               <div className="flex items-center gap-2.5">
